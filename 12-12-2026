@@ -1,0 +1,5 @@
+1. 239 --> Sliding Window maximum --> Deque 
+2. 1046 --> Last Stone Weight --> PriorityQueue - min heap
+3. Kth Largest Element --> Min heap
+4. 167 --> Two Sum II - Input Array Is Sorted
+5. 15 --> 3sum
